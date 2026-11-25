@@ -1,26 +1,26 @@
 class Anypick < Formula
   desc "Native account and proxy manager for AI coding clients"
   homepage "https://github.com/outof0/anypick"
-  version "1.2.2"
+  version "1.2.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/outof0/anypick/releases/download/v1.2.2/anypick-1.2.2-darwin-arm64.tar.gz"
-      sha256 "661c7f867d6a414be45bd39f1abe61b95b917eaa84b88e61e0ede9d342159535"
+      url "https://github.com/outof0/anypick/releases/download/v1.2.3/anypick-1.2.3-darwin-arm64.tar.gz"
+      sha256 "67c9005c1376a185704f636d85cbe6e694dd57d863675e08a19b28a9b8d54af0"
     else
-      url "https://github.com/outof0/anypick/releases/download/v1.2.2/anypick-1.2.2-darwin-amd64.tar.gz"
-      sha256 "7a5724f89a1f0b64340671c2ce1739ca241946f882d40b7e64bfae7dd45bf863"
+      url "https://github.com/outof0/anypick/releases/download/v1.2.3/anypick-1.2.3-darwin-amd64.tar.gz"
+      sha256 "f95fa9979c752424c1b786f26cd0af05a2f099da08f81a5340ac0498312eeff5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/outof0/anypick/releases/download/v1.2.2/anypick-1.2.2-linux-arm64.tar.gz"
-      sha256 "573695e86310b10bab4e799093fc0f2f2de3e794545fcdec9f1e5bc4349e612a"
+      url "https://github.com/outof0/anypick/releases/download/v1.2.3/anypick-1.2.3-linux-arm64.tar.gz"
+      sha256 "692dec052eacc2edbd16d332ecbd00e8e71416e2b0a0d60414e7dfc320556847"
     else
-      url "https://github.com/outof0/anypick/releases/download/v1.2.2/anypick-1.2.2-linux-amd64.tar.gz"
-      sha256 "580a302f657c9b1602dfedac29d0ff7fb0f9936cc1b9611d870587cfc1688e3d"
+      url "https://github.com/outof0/anypick/releases/download/v1.2.3/anypick-1.2.3-linux-amd64.tar.gz"
+      sha256 "13f30f7493d18fa1a09261c1fdac9b3128722988b99e7a229f000bb0c2d0067a"
     end
   end
 
