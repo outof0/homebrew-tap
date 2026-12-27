@@ -1,8 +1,8 @@
 cask "anypick" do
-  version "1.2.5"
-  sha256 "56d4d32d14a6b82360cfc17ed15078bc2047bd5e76a4ffc3d46d73c577f458c7"
+  version "1.3.0"
+  sha256 "0333d44d0a792059e5b237b7b9e0f48c1765bd70219b0b114474053daabb1d03"
 
-  url "https://github.com/outof0/anypick/releases/download/v1.2.5/AnyPick-macos-universal.zip"
+  url "https://github.com/outof0/anypick/releases/download/v1.3.0/AnyPick-macos-universal.zip"
   name "AnyPick"
   desc "Native account and proxy manager for AI coding clients"
   homepage "https://github.com/outof0/anypick"
